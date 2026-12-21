@@ -109,3 +109,13 @@ Mon Dec 21 2026 11:6:48 [SERVER-NAME] info: [34mA user connected[39m
 Mon Dec 21 2026 11:6:48 [SERVER-NAME] info: 10.10.13.4 - GET /api/v1/chat 200 - 10.750 ms
 Mon Dec 21 2026 11:6:48 [SERVER-NAME] info: 10.10.13.4 - GET /image/scaled_67-1797825218822.png 304 - 0.249 ms
 Mon Dec 21 2026 11:6:49 [SERVER-NAME] info: [31mA user disconnect[39m
+Mon Dec 21 2026 11:22:54 [SERVER-NAME] info: [33m♻️  Application listening on   10.10.13.4:7005[39m
+Mon Dec 21 2026 11:22:54 [SERVER-NAME] info: [32m🚀 Database connected successfully[39m
+Mon Dec 21 2026 11:22:56 [SERVER-NAME] info: [33m♻️  Application listening on   10.10.13.4:7005[39m
+Mon Dec 21 2026 11:22:56 [SERVER-NAME] info: [32m🚀 Database connected successfully[39m
+Mon Dec 21 2026 11:22:59 [SERVER-NAME] info: [33m♻️  Application listening on   10.10.13.4:7005[39m
+Mon Dec 21 2026 11:22:59 [SERVER-NAME] info: [32m🚀 Database connected successfully[39m
+Mon Dec 21 2026 11:23:2 [SERVER-NAME] info: [33m♻️  Application listening on   10.10.13.4:7005[39m
+Mon Dec 21 2026 11:23:2 [SERVER-NAME] info: [32m🚀 Database connected successfully[39m
+Mon Dec 21 2026 11:23:5 [SERVER-NAME] info: [33m♻️  Application listening on   10.10.13.4:7005[39m
+Mon Dec 21 2026 11:23:5 [SERVER-NAME] info: [32m🚀 Database connected successfully[39m

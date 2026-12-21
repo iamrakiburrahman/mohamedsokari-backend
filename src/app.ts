@@ -19,7 +19,9 @@ app.use(
      cors({
           origin: [
                'https://ecommercess-admin-dashboard.netlify.app',
-               'http://10.0.60.110:3003',
+               'http://72.61.147.39:4173',
+               'http://72.61.147.39:4174',
+               'http://72.61.147.39:5173',
                'http://localhost:5173',
                'http://localhost:4173',
                'http://127.0.0.1:5173',
