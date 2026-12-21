@@ -17,7 +17,9 @@ import { twilioService } from '../../builder/TwilioService';
 
 //login
 const login = async (payload: ILoginData) => {
-     const { emailOrPhone, password } = payload;
+     const { password } = payload;
+     // phone keyboards / autofill often add a trailing space to emails -> normalise before lookup
+     const emailOrPhone = String(payload.emailOrPhone ?? '').trim();
      if (!password) {
           throw new AppError(StatusCodes.BAD_REQUEST, 'Password is required!');
      }

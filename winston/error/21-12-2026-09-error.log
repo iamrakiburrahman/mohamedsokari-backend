@@ -1,0 +1,120 @@
+Mon Dec 21 2026 9:2:10 [SERVER-NAME] error: 10.10.13.4 - GET /api/v1/orders/transaction/6b289579f73af173c5bc0d57 404 - 8.828 ms
+Mon Dec 21 2026 9:2:11 [SERVER-NAME] error: 10.10.13.4 - PUT /api/v1/admin/reports/6b289579f73af173c5bc0d57/status 404 - 9.853 ms
+Mon Dec 21 2026 9:2:11 [SERVER-NAME] error: 10.10.13.4 - GET /api/v1/admin/reports/6b289579f73af173c5bc0d57 404 - 4.898 ms
+Mon Dec 21 2026 9:2:11 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/feedback 400 - 3.967 ms
+Mon Dec 21 2026 9:2:51 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/banner 404 - 4.467 ms
+Mon Dec 21 2026 9:2:51 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/feature?page=1&sort=-totalViews 404 - 3.759 ms
+Mon Dec 21 2026 9:2:51 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/resent?page=1 404 - 4.630 ms
+Mon Dec 21 2026 9:2:51 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 7.395 ms
+Mon Dec 21 2026 9:2:51 [SERVER-NAME] error: 10.10.13.199 - PATCH /api/v1/notifications 404 - 2.680 ms
+Mon Dec 21 2026 9:2:51 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 6.353 ms
+Mon Dec 21 2026 9:2:56 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 6.688 ms
+Mon Dec 21 2026 9:8:26 [SERVER-NAME] error: 10.10.13.4 - PATCH /api/v1/admin/product-managments/6b28958c318f0c89aeeca78e 400 - 2.933 ms
+Mon Dec 21 2026 9:10:57 [SERVER-NAME] error: 10.10.13.199 - PATCH /api/v1/notifications 404 - 24.986 ms
+Mon Dec 21 2026 9:10:57 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 11.436 ms
+Mon Dec 21 2026 9:10:57 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/feature?page=1&sort=-totalViews 404 - 11.328 ms
+Mon Dec 21 2026 9:10:57 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/resent?page=1 404 - 14.066 ms
+Mon Dec 21 2026 9:10:57 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 14.621 ms
+Mon Dec 21 2026 9:10:58 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/banner 404 - 17.411 ms
+Mon Dec 21 2026 9:11:3 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 6.486 ms
+Mon Dec 21 2026 9:13:13 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/banner 404 - 3.724 ms
+Mon Dec 21 2026 9:13:13 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/feature?page=1&sort=-totalViews 404 - 4.422 ms
+Mon Dec 21 2026 9:13:13 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/resent?page=1 404 - 5.120 ms
+Mon Dec 21 2026 9:13:13 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 2.676 ms
+Mon Dec 21 2026 9:13:13 [SERVER-NAME] error: 10.10.13.199 - PATCH /api/v1/notifications 404 - 2.612 ms
+Mon Dec 21 2026 9:13:13 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 1.883 ms
+Mon Dec 21 2026 9:14:13 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/chat 404 - 5.114 ms
+Mon Dec 21 2026 9:14:15 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 8.708 ms
+Mon Dec 21 2026 9:14:26 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/feature?page=1&sort=-totalViews 404 - 4.071 ms
+Mon Dec 21 2026 9:14:26 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/banner 404 - 3.944 ms
+Mon Dec 21 2026 9:14:26 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/resent?page=1 404 - 1.966 ms
+Mon Dec 21 2026 9:14:26 [SERVER-NAME] error: 10.10.13.199 - PATCH /api/v1/notifications 404 - 1.396 ms
+Mon Dec 21 2026 9:14:26 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 2.140 ms
+Mon Dec 21 2026 9:14:26 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 404 - 2.097 ms
+Mon Dec 21 2026 9:14:48 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/chat 404 - 17.305 ms
+Mon Dec 21 2026 9:14:48 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/chat 404 - 1.943 ms
+Mon Dec 21 2026 9:14:50 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 7.027 ms
+Mon Dec 21 2026 9:14:52 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 14.006 ms
+Mon Dec 21 2026 9:18:39 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/support 404 - 2.613 ms
+Mon Dec 21 2026 9:18:42 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/chat/create-chat 404 - 6.208 ms
+Mon Dec 21 2026 9:18:44 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/chat/create-chat 404 - 2.780 ms
+Mon Dec 21 2026 9:18:45 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/chat/create-chat 404 - 14.998 ms
+Mon Dec 21 2026 9:20:6 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/admin/tutorials 400 - 10.584 ms
+Mon Dec 21 2026 9:20:6 [SERVER-NAME] error: 10.10.13.4 - PUT /api/v1/admin/tutorials/ 404 - 0.507 ms
+Mon Dec 21 2026 9:20:7 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/change-password 400 - 222.878 ms
+Mon Dec 21 2026 9:20:47 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/support 404 - 6.262 ms
+Mon Dec 21 2026 9:20:48 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/chat/create-chat 404 - 8.199 ms
+Mon Dec 21 2026 9:21:4 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/chat 404 - 5.212 ms
+Mon Dec 21 2026 9:21:4 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 6.365 ms
+Mon Dec 21 2026 9:29:28 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/chat 404 - 3.173 ms
+Mon Dec 21 2026 9:30:25 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 8.946 ms
+Mon Dec 21 2026 9:31:9 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/admin/product-managments 400 - 11.614 ms
+Mon Dec 21 2026 9:31:9 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/admin/product-managments 400 - 3.451 ms
+Mon Dec 21 2026 9:33:31 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/users/profile 404 - 4.201 ms
+Mon Dec 21 2026 9:34:3 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 6.148 ms
+Mon Dec 21 2026 9:34:6 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.902 ms
+Mon Dec 21 2026 9:34:7 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.244 ms
+Mon Dec 21 2026 9:34:7 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 1.869 ms
+Mon Dec 21 2026 9:34:7 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 1.703 ms
+Mon Dec 21 2026 9:34:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.127 ms
+Mon Dec 21 2026 9:34:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.355 ms
+Mon Dec 21 2026 9:34:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.803 ms
+Mon Dec 21 2026 9:34:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 7.198 ms
+Mon Dec 21 2026 9:34:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.549 ms
+Mon Dec 21 2026 9:34:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 3.850 ms
+Mon Dec 21 2026 9:34:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.887 ms
+Mon Dec 21 2026 9:34:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.361 ms
+Mon Dec 21 2026 9:34:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 10.836 ms
+Mon Dec 21 2026 9:34:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 4.013 ms
+Mon Dec 21 2026 9:34:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 4.704 ms
+Mon Dec 21 2026 9:34:10 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 4.666 ms
+Mon Dec 21 2026 9:34:10 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.397 ms
+Mon Dec 21 2026 9:34:10 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 10.550 ms
+Mon Dec 21 2026 9:35:4 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 5.578 ms
+Mon Dec 21 2026 9:35:10 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 7.108 ms
+Mon Dec 21 2026 9:39:29 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 25.152 ms
+Mon Dec 21 2026 9:40:16 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 15.532 ms
+Mon Dec 21 2026 9:40:28 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 4.083 ms
+Mon Dec 21 2026 9:41:20 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 16.554 ms - User doesn't exist!
+Mon Dec 21 2026 9:41:20 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 215.843 ms - Password is incorrect!
+Mon Dec 21 2026 9:41:20 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 1.378 ms - Validation Error
+Mon Dec 21 2026 9:43:6 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 3.340 ms - User doesn't exist!
+Mon Dec 21 2026 9:43:6 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 2.393 ms - User doesn't exist!
+Mon Dec 21 2026 9:43:7 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 2.149 ms - User doesn't exist!
+Mon Dec 21 2026 9:43:24 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 10.917 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:15 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 18.590 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:17 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 3.570 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:17 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 12.439 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:18 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 11.865 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:19 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 9.245 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:24 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 12.052 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:24 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 4.477 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:24 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 12.265 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:25 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 4.052 ms - User doesn't exist!
+Mon Dec 21 2026 9:44:38 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 27.370 ms - User doesn't exist!
+Mon Dec 21 2026 9:45:38 [SERVER-NAME] error: Login lookup failed: {"email":"T�st-seller@example.com"} (length 23, contains unusual characters)
+Mon Dec 21 2026 9:45:38 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/auth/login 400 - 25.905 ms - User doesn't exist!
+Mon Dec 21 2026 9:48:58 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 18.200 ms - User doesn't exist!
+Mon Dec 21 2026 9:49:3 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 7.961 ms - User doesn't exist!
+Mon Dec 21 2026 9:49:32 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 13.407 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:5 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.303 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:6 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 8.157 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:7 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 5.867 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:7 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 11.018 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:7 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 7.391 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 11.300 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.605 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:8 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 3.997 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 2.651 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 3.910 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 1.888 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 3.567 ms - User doesn't exist!
+Mon Dec 21 2026 9:50:9 [SERVER-NAME] error: 10.10.13.199 - POST /api/v1/auth/login 400 - 9.851 ms - User doesn't exist!
+Mon Dec 21 2026 9:52:40 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 401 - 10.622 ms - You are not authorized !!
+Mon Dec 21 2026 9:52:40 [SERVER-NAME] error: 10.10.13.199 - PATCH /api/v1/notifications 401 - 1.283 ms - You are not authorized !!
+Mon Dec 21 2026 9:52:40 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/resent?page=1 401 - 0.924 ms - You are not authorized !!
+Mon Dec 21 2026 9:52:40 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/notifications 401 - 1.655 ms - You are not authorized !!
+Mon Dec 21 2026 9:52:40 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/products/feature?page=1&sort=-totalViews 401 - 2.719 ms - You are not authorized !!
+Mon Dec 21 2026 9:52:40 [SERVER-NAME] error: 10.10.13.199 - GET /api/v1/banner 401 - 5.758 ms - You are not authorized !!
+Mon Dec 21 2026 9:57:7 [SERVER-NAME] error: 10.10.13.4 - POST /api/v1/admin/product-managments 404 - 0.980 ms - -
+Mon Dec 21 2026 9:59:30 [SERVER-NAME] error: 10.10.13.4 - PATCH /api/v1/admin/product-managments/6b28958c318f0c89aeeca78e 404 - 0.940 ms - -

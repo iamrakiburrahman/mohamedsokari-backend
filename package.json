@@ -3,13 +3,14 @@
      "version": "1.0.0",
      "main": "index.js",
      "scripts": {
-          "start": "ts-node-dev --respawn --transpile-only src/server.ts",
-          "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+          "start": "node scripts/free-port.js && ts-node-dev --respawn --transpile-only src/server.ts",
+          "dev": "node scripts/free-port.js && ts-node-dev --respawn --transpile-only src/server.ts",
           "test": "echo \"Error: no test specified\" && exit 1",
           "lint": "eslint src/**/*.ts",
           "lint:fix": "eslint src/**/*.ts --fix",
           "format": "prettier . --write",
-          "seed": "ts-node src/seed/seedAdmin.ts"
+          "seed": "ts-node src/seed/seedAdmin.ts",
+          "seed:categories": "ts-node src/seed/seedCategories.ts"
      },
      "keywords": [],
      "author": "",

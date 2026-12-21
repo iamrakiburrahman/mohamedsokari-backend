@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 1
+    },
+    "auditLog": "d:\\projects\\E-Commerce-App\\winston\\error\\.91a046bdc074307b2e9ca9ede84057ba26fbdb99-audit.json",
+    "files": [
+        {
+            "date": 1797821236305,
+            "name": "d:\\projects\\E-Commerce-App\\winston\\error\\21-12-2026-08-error.log",
+            "hash": "fcec363e86375f4767a800abe8a34f0ee5272da15a2876cdb24c521a25d5abdd"
+        },
+        {
+            "date": 1797822102223,
+            "name": "d:\\projects\\E-Commerce-App\\winston\\error\\21-12-2026-09-error.log",
+            "hash": "6b6e9c6e45d4a43f6b39821b86c283c7bdd3ed04d12090fc9beebb829b68423e"
+        },
+        {
+            "date": 1797829477024,
+            "name": "d:\\projects\\E-Commerce-App\\winston\\error\\21-12-2026-11-error.log",
+            "hash": "e0885881d2dd9215bbee7d9f29b70f698d34d8010c5d220d2ca02fa17c20f467"
+        }
+    ],
+    "hashType": "sha256"
+}

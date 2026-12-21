@@ -7,7 +7,7 @@ morgan.token('message', (req: Request, res: Response) => res?.locals.errorMessag
 
 const getIpFormat = () => (config.node_env === 'development' ? ':remote-addr - ' : '');
 const successResponseFormat = `${getIpFormat()}:method :url :status - :response-time ms`;
-const errorResponseFormat = `${getIpFormat()}:method :url :status - :response-time ms`;
+const errorResponseFormat = `${getIpFormat()}:method :url :status - :response-time ms - :message`;
 
 const successHandler = morgan(successResponseFormat, {
      skip: (req: Request, res: Response) => res.statusCode >= 400,

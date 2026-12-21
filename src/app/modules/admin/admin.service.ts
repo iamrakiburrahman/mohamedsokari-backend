@@ -8,6 +8,10 @@ const createAdminToDB = async (payload: Partial<IUser>): Promise<IUser> => {
      payload.role = USER_ROLES.ADMIN;
      payload.verified = true;
      payload.status = 'active';
+     // contactNumber is unique with a '' default, so a 2nd admin without a phone would collide
+     if (!payload.contactNumber) {
+          payload.contactNumber = `admin-${Date.now()}`;
+     }
      const createAdmin: any = await User.create(payload);
      if (!createAdmin) {
           throw new AppError(StatusCodes.BAD_REQUEST, 'Failed to create Admin');
@@ -24,7 +28,7 @@ const deleteAdminFromDB = async (id: any): Promise<IUser | undefined> => {
 };
 
 const getAdminFromDB = async (): Promise<IUser[]> => {
-     const admins = await User.find({ role: 'SUPER_ADMIN' }).select(
+     const admins = await User.find({ role: { $in: ['ADMIN', 'SUPER_ADMIN'] } }).select(
           'name email contactNumber image contact role createdAt',
      );
      return admins;

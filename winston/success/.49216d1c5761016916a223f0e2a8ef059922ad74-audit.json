@@ -1,0 +1,35 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 1
+    },
+    "auditLog": "D:\\projects\\E-Commerce-App\\winston\\success\\.49216d1c5761016916a223f0e2a8ef059922ad74-audit.json",
+    "files": [
+        {
+            "date": 1797765132648,
+            "name": "D:\\projects\\E-Commerce-App\\winston\\success\\20-12-2026-17-success.log",
+            "hash": "1ee3de98d5cb68937e198ea050e6b36bf93e8e56ceea32e37730a3cd9fd172c6"
+        },
+        {
+            "date": 1797819806169,
+            "name": "D:\\projects\\E-Commerce-App\\winston\\success\\21-12-2026-08-success.log",
+            "hash": "a3591735cb4688918a4c8db298e3bca317dd3d2bacf105599222ed19cca95b29"
+        },
+        {
+            "date": 1797822102222,
+            "name": "D:\\projects\\E-Commerce-App\\winston\\success\\21-12-2026-09-success.log",
+            "hash": "c98fb915819073a35a9c223569b34caed545a3a306af2bdf9b774aaff1e5d692"
+        },
+        {
+            "date": 1797825614206,
+            "name": "D:\\projects\\E-Commerce-App\\winston\\success\\21-12-2026-10-success.log",
+            "hash": "1fad63a920d1afc776287b69a17e1c1c4850b2d51016615650e521a93da29666"
+        },
+        {
+            "date": 1797829477021,
+            "name": "D:\\projects\\E-Commerce-App\\winston\\success\\21-12-2026-11-success.log",
+            "hash": "f9936a45925eabe7301be6d83ff29c85632ee712d6dc0ab7c4ae7a38bbdfda32"
+        }
+    ],
+    "hashType": "sha256"
+}

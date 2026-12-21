@@ -11,6 +11,9 @@ export const globalErrorHandler: ErrorRequestHandler = (
      // Process the all error function
      const { statusCode, message, errorSources } = processError(error);
 
+     // exposed to the morgan error logger so the log line shows WHY the request failed
+     res.locals.errorMessage = message;
+
      // Respond with a consistent error structure
      res.status(statusCode).json({
           success: false,

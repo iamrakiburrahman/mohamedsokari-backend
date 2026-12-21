@@ -50,7 +50,7 @@ const getReviewAnalysis = async () => {
      };
 };
 const getReviews = async (query: Record<string, unknown>) => {
-     const queryBuilder = new QueryBuilder(Review.find({}), query);
+     const queryBuilder = new QueryBuilder(Review.find({}).populate('customer', 'name email image'), query);
      const review = await queryBuilder.filter().sort().paginate().fields().modelQuery.exec();
 
      const meta = await queryBuilder.countTotal();
